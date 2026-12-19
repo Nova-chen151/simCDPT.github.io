@@ -24,7 +24,7 @@ jobs:
       - name: Stage the static project site
         run: |
           mkdir _site
-          cp -R index.html sitemap.xml static _site/
+          cp -R index.html sitemap.xml googlec8687cbd9aaa0ae3.html static _site/
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
